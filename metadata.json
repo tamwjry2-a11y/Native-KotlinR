@@ -1,0 +1,6 @@
+{
+  "name": "Neon Rush",
+  "description": "High-octane 2D neon cyberpunk endless runner arcade game with 3-lane swipe controls, 8 unlockable runners, missions, daily rewards, and local leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
